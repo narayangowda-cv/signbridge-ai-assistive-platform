@@ -103,13 +103,11 @@
     "display_text": "Thank you",
     "video": "thank_you.mp4",
     "synonyms": [
-      "thanks",
-      "appreciate it",
-      "thank you so much"
+      "thank you"
     ],
     "supported": true,
-    "isl_validated": true,
-    "category": "politeness"
+    "isl_validated": false,
+    "category": "general"
   },
   {
     "id": "admin_test",
