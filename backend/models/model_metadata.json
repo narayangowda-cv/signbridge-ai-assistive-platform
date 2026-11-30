@@ -1,0 +1,13 @@
+{
+  "supported_classes": [
+    "hello",
+    "water",
+    "food",
+    "help",
+    "yes",
+    "no"
+  ],
+  "accuracy": 1.0,
+  "n_features": 63,
+  "model_type": "RandomForestClassifier"
+}
