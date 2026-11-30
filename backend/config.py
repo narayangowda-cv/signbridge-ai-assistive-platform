@@ -34,5 +34,5 @@ MODEL_PATH = str(BASE_DIR / os.getenv("MODEL_PATH", "backend/models/gesture_mode
 METADATA_PATH = str(BASE_DIR / os.getenv("METADATA_PATH", "backend/models/model_metadata.json"))
 
 # CORS
-cors_env = os.getenv("CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000")
+cors_env = os.getenv("CORS_ORIGINS", "http://localhost:3000,http://localhost:3001,http://127.0.0.1:3001,http://127.0.0.1:3000")
 CORS_ORIGINS = [origin.strip() for origin in cors_env.split(",")]
